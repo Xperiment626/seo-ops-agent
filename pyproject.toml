@@ -1,0 +1,26 @@
+[project]
+name = "seo-ops-agent"
+version = "0.1.0"
+description = "Technical SEO audits, AI-proposed fixes with human approval, and publishing to WordPress"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Iñaki Manosalvas" }]
+dependencies = ["anthropic>=0.40"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+seo-ops = "seo_ops.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
