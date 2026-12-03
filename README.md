@@ -2,6 +2,8 @@
 
 [![ci](https://github.com/Xperiment626/seo-ops-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Xperiment626/seo-ops-agent/actions/workflows/ci.yml)
 
+**Interactive demo (runs in the browser, no API calls):** https://xperiment626.github.io/ai-demos/seo.html
+
 **Weekly technical SEO for a WordPress site: audit, AI-proposed fixes, human approval, publish through the REST API, and a report that shows what changed.**
 
 ```
